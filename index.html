@@ -61,6 +61,14 @@
     <!-- Stylesheets -->
     <link rel="preload" as="style" href="./css/main.css" />
     <link rel="stylesheet" href="./css/main.css" />
+    <style>
+      #projects .project-wrapper .row {
+        grid-template-columns: 1fr;
+      }
+      #projects .project-wrapper__text {
+        max-width: 100%;
+      }
+    </style>
 
     <!-- FontAwesome Icons -->
     <link
@@ -115,9 +123,8 @@
             <p class="about-wrapper__info-text">
               I am a third-year Data Science undergraduate at Michigan
               Technological University (minor in Cybersecurity, expected
-              graduation May 2028) passionate about turning raw operational and
-              industrial data into reliable software pipelines and actionable
-              analytics.
+              graduation May 2028) focused on turning operational and industrial
+              data into reliable software pipelines and actionable analytics.
             </p>
             <p class="about-wrapper__info-text">
               <strong>Experience:</strong> Development Lead on the Mechatronics
@@ -156,6 +163,85 @@
           <article class="row">
             <div class="project-wrapper__text">
               <h3 class="project-wrapper__text-title">
+                AutoCAD-to-Ignition SCADA Automation Pipeline
+              </h3>
+              <p class="project-wrapper__text-info">
+                Architected a hybrid automation workflow as Development Lead on
+                the MICE Enterprise team at Michigan Tech for Mercury Marine.
+                The pipeline converts plant-floor AutoCAD drawings into clean
+                static SVGs, structured <code>tags.json</code> definitions, and
+                <code>instances.json</code> coordinate manifests to streamline
+                industrial IIoT dashboard deployment.
+              </p>
+              <div class="project-wrapper__text-btns">
+                <a
+                  href="https://github.com/mice-enterprise2026/Plant-Map-AutoCAD-Import-to-Ignition-Automation-"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="cta-btn cta-btn--hero cta-btn--projects"
+                  >View GitHub</a
+                >
+              </div>
+            </div>
+          </article>
+          <!-- /END Project 1 -->
+
+          <!-- Project 2 -->
+          <article class="row">
+            <div class="project-wrapper__text">
+              <h3 class="project-wrapper__text-title">
+                Operational Log Analytics &amp; Telemetry Dashboard
+              </h3>
+              <p class="project-wrapper__text-info">
+                Built an end-to-end log parsing and telemetry analytics workflow
+                using Linux CLI, Bash, Regex, and Python to extract and
+                normalize raw operational logs into a relational star schema,
+                visualized in Microsoft Power BI with Power Query M
+                transformations and custom DAX metrics.
+              </p>
+              <div class="project-wrapper__text-btns">
+                <a
+                  href="https://github.com/dkotelni-arch"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="cta-btn cta-btn--hero cta-btn--projects"
+                  >View GitHub</a
+                >
+              </div>
+            </div>
+          </article>
+          <!-- /END Project 2 -->
+
+          <!-- Project 3 -->
+          <article class="row">
+            <div class="project-wrapper__text">
+              <h3 class="project-wrapper__text-title">
+                Python PC Hardware Scraper &amp; Build Recommender
+              </h3>
+              <p class="project-wrapper__text-info">
+                Developed a Python web scraper and CLI recommendation tool in
+                WSL (Ubuntu) using BeautifulSoup, <code>pathlib</code>, and
+                <code>csv</code> to collect CPU/GPU benchmark datasets and
+                generate balanced hardware build configurations tailored to
+                target performance scores.
+              </p>
+              <div class="project-wrapper__text-btns">
+                <a
+                  href="https://github.com/dkotelni-arch"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="cta-btn cta-btn--hero cta-btn--projects"
+                  >View GitHub</a
+                >
+              </div>
+            </div>
+          </article>
+          <!-- /END Project 3 -->
+
+          <!-- Project 4 -->
+          <article class="row">
+            <div class="project-wrapper__text">
+              <h3 class="project-wrapper__text-title">
                 Personal Data Science Portfolio Website
               </h3>
               <p class="project-wrapper__text-info">
@@ -181,26 +267,8 @@
                 >
               </div>
             </div>
-
-            <div class="project-wrapper__image">
-              <a
-                href="https://github.com/dkotelni-arch/dkotelni-arch.github.io"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                <div class="thumbnail rounded">
-                  <img
-                    src="./assets/project.png"
-                    class="img-fluid"
-                    alt="Personal Portfolio Website"
-                    width="1366"
-                    height="767"
-                  />
-                </div>
-              </a>
-            </div>
           </article>
-          <!-- /END Project 1 -->
+          <!-- /END Project 4 -->
         </div>
       </div>
     </section>
